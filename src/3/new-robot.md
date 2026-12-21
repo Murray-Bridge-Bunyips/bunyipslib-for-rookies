@@ -30,12 +30,12 @@ Open the new directory of your robot's name, and double-click to open the `build
 ![](./buildgradle.png)
 ![](./commented.png)
 
-Expand the dots, then uncomment lines 1-4 inside this file:
+Expand the dots, then uncomment line 1 inside this file:
 
 ![](./uncommented.png)
 
 > [!NOTE]
-> You can optionally uncomment lines 6-14 to configure Sloth Load.
+> You can optionally uncomment lines 4-12 to configure Sloth Load.
 >
 > Sloth Load allows you to "fast build" code during rapid testing. However, this is out of scope of this guide and setup is explained by [this BunyipsLib Wiki page](https://github.com/Murray-Bridge-Bunyips/BunyipsLib/wiki/Installation#using-sloth-load-fast-sdk-deployment). It is optional but recommended.
 

@@ -8,7 +8,8 @@ This quickstart is designed to assist new programmers in creating a robot config
 ## BunyipsLib for Rookies
 
 [![](https://raw.githubusercontent.com/Murray-Bridge-Bunyips/.github/main/bunyipslib_banner.png)](https://git.bubner.me/bunyipslib)
-Covered in this guide is the operation of **BunyipsLib v7.3.2** in the [BunyipsFTC](https://git.bubner.me/bunyipsftc) project.
+Covered in this guide is the operation of **BunyipsLib** in the [BunyipsFTC](https://git.bubner.me/bunyipsftc) project.
+At the time of writing, BunyipsLib **v7.3.2** was used. Future updates to the library may not be reflected in this guide.
 
 This guide is an introduction to setting up a robot's software, and bootstrapping a basic configuration that can be expanded
 for more advanced features. Be sure to read the [BunyipsLib Wiki](https://bunyipslib.wiki.bubner.me/) for BunyipsLib-specific and advanced operations.
